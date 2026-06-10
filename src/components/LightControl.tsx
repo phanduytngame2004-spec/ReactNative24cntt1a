@@ -13,7 +13,7 @@ const LightControl = ({ isOn, brightness, onToggle, onIncrease, onDecrease }: Li
   // Bóng đèn vẽ bằng View với hiệu ứng đổ bóng tùy thuộc độ sáng khi bật
   const bulbGlowStyle: ViewStyle = isOn 
     ? {
-        backgroundColor: '#FFD700',
+        backgroundColor: `rgba(255, 215, 0, ${Math.max(brightness / 100, 0.1)})`,
         shadowColor: '#FFD700',
         shadowOffset: { width: 0, height: 0 },
         shadowOpacity: brightness / 100, // Độ mờ của bóng phản ánh độ sáng
